@@ -80,7 +80,7 @@ _Full guide: [`USAGE.md`](USAGE.md)_
 
 ## Architecture
 
-The repository contains 61 files of Elixir/Phoenix source, organised under `config/`, `lib/`, `priv/`, `test/`. Kick off `./install.sh` to pull packages and seed the database, then the app is up. Step-by-step setup guide: [`INSTALL.md`](INSTALL.md).
+The repository contains 48 files of Elixir/Phoenix source, organised under `config/`, `lib/`, `priv/`, `test/`. Kick off `./install.sh` to pull packages and seed the database, then the app is up. Step-by-step setup guide: [`INSTALL.md`](INSTALL.md).
 
 ## FAQ
 
